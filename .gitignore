@@ -1,0 +1,10 @@
+# Ignore virtual environment folder
+.venv/
+
+# Ignore environment variable files
+.env
+
+# Ignore JetBrains IDE folder (PyCharm, IntelliJ, etc.)
+.idea/
+
+__pycache__/
